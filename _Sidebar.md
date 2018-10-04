@@ -1,4 +1,4 @@
-![GATE SQA](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/Manual-Qualidade)
+![GATE_SQA](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/Manual-Qualidade)
   * [GES](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/MQ_GES)
     * [MQ_GES_DIV_REU](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/MQ_GES_DIV_REU)
     * [MQ_GES_RH](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/MQ_GES_RH)
