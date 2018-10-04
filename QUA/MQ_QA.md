@@ -48,3 +48,4 @@ Workflow Equipa | QA_TEAM_WORKFLOW
 Organica Equipa | QUA_ORGANICA
 Criação de Templates | MQ_QUA_TEMPLATE_STRUCT
 Validação Documentos | QUA_VALIDACAO_DOCS
+Identidade da Equipa | MQ_IDENTITY
