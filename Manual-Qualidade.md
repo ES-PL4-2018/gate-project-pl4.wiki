@@ -1,1 +1,0 @@
-# Teste de funcionalidade para colocação do manual de qualidade
