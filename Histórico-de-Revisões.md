@@ -1,5 +1,3 @@
-#Histórico de Revisões
-
 |Versão|Autores|Data|Notas|
 |---|---|---|---|
 |0.1|João Silva, João Soares, Madalena Santos, Maria Pereira, Pedro Fernandes, Sergii|week #3|Recolha dos processos existentes|
