@@ -1,5 +1,5 @@
 [GATE](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/Home)
- * [HISTÓRICO DE REVISÕES](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/Histórico-de-Revisões)
+ * [Histórico de versões](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/Histórico-de-Revisões)
  * [GES](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/MQ_GES)
     * [MQ_GES_DIV_REU](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/MQ_GES_DIV_REU)
     * [MQ_GES_RH](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/MQ_GES_RH)
