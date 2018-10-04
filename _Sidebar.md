@@ -1,5 +1,5 @@
-[GATE_SQA](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/Home)
-  * [GES](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/MQ_GES)
+[GATE](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/Home)
+ * [GES](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/MQ_GES)
     * [MQ_GES_DIV_REU](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/MQ_GES_DIV_REU)
     * [MQ_GES_RH](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/MQ_GES_RH)
     * [MQ_GES_RH_ACO](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/MQ_GES_RH_ACO)
