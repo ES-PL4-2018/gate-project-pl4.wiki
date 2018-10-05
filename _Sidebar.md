@@ -1,4 +1,4 @@
-![GATE](http://http://onept.pt/gatepl4/gate.png)
+![GATE](http://onept.pt/gatepl4/gate.png)
  * [Home](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/Home)
   * [Histórico de versões](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/Histórico-de-Revisões)
   * [Informações gerais](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/Informação-Geral)
