@@ -1,5 +1,5 @@
-![GATE](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/gate.svg) 
- *[Home](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/Home)
+![GATE](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/gate.svg)
+ * [Home](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/Home)
   * [Histórico de versões](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/Histórico-de-Revisões)
   * [Informações gerais](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/Informação-Geral)
   * [Glossário](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/Glossário)
