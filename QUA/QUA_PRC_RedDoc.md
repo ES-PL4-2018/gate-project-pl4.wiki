@@ -1,6 +1,6 @@
 # REDAÇÃO DE UM DOCUMENTO
 
-**DOC ID:** QA\_PRC\_RedDoc\_v0.2
+**DOC ID:** QUA_PRC_RedDoc
 
 #### TABELA DE VERSÕES
 
@@ -26,7 +26,6 @@ Na fase final do processo, o documento tem que ser aprovado pelos responsáveis 
 | NOME | CURSO | CARGO |
 |------|-------|-------|
 | Madalena |LEI|Teamlead QA
-<o coordenador é o coordenador da unidade, os colaboradores são os elementos da mesma unidade que contribuiram para a descrição do processo>
 
 
 #### INPUTS

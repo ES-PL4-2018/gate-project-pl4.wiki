@@ -1,4 +1,5 @@
-# MQ_VAL_PROC (Validação de processos)
+# QUA_VALIDACAO_PROCESSOS
+
 ## **TABELA DE VERSÕES**
 | VERSÃO | DATA | AUTORES | DESCRIÇÃO |
 |-|-|-|-|

@@ -1,65 +1,38 @@
-# VALIDAÇÃO
+# VALIDAÇÃO DOCUMENTOS
 
-**DOC ID:**  QA_VALIDACAO_DOCS_v0.2
+**DOC ID:** QUA_VALIDACAO_DOCS
 
 #### TABELA DE VERSÕES
-
 | VERSÃO | DATA | AUTORES | DESCRIÇÃO |
-|--------|------|---------|-----------|
-|   0.1     |    26/09/2018  |    Maria Pereira     |       Criação do processo    |
-|   0.2     |    03/10/2018  |    Sergii Mykolyshyn     |       Alterações    |
+|-|-|-|-|
+| 0.1 | 25/09/2018 | Sergii Mykolyshyn | Criação do processo |
+| 0.2 | 04/10/2018 | Maria Pereira | Alterações |
+| 0.3 | 16/10/2018 | Sergii Mykolyshyn | Reestruturação e alterações
+|1.0|16/10/2018|João Soares|Revisão e Aprovação
 
-<br>
+## DESCRIÇAO DO PROCESSO
+O processo relata qual a metodologia para validação de artefactos.
 
-| UNIDADE | COORDENADOR |
-|---------|-------------|
-|    QA     |    Madalena Santos    |
+## INPUTS
+* Cards do *Trello* criadas;
+* Documentos validados / em processo de validação;
+* Commits no *GitHub*.
 
-<br>
+## CRITÉRIO DE ATIVAÇÃO/TRIGGER
+* Realizado sempre que houver um processo a ser validado.
 
-#### DESCRIÇÃO DO PROCESSO
-O processo relata qual a metodologia para a validação de qualquer documento.
-Todos os documentos precisam de ser validados pela unidade de Qualidade antes de serem dados como definitivos. Para tal existirá um elemento encarregue de fazer a revisão do mesmo, onde será analisado a sua estrutura e o seu conteúdo. A revisão final será feita pelo coordenador.
+## DESCRIÇÃO DAS TAREFAS
+Quando se pretende validar um artefacto, deve-se ir ao *Trello* e selecionar a card com a qual se vai trabalhar. Cada card corresponde a um pull request, pelo que é necessário verificar o histórico de pull requests no *GitHub*, para ver se existe algum a ser aprovado. Caso o artefacto não tenha inconformidades, deve-se aprovar o seu pull request e atualizar a card do *Trello*. Caso contrário, deve-se recusar o pull request (quem o criou é notificado) e criar uma card no Trello da respetiva unidade, avisando que o artefacto deve ser corrigido.
 
-<br>
+## OUTPUTS
+* Resultado da validação (arquivado no histórico do pull request)
+* Artefacto validado, se for revisto e o seu pull request aprovado;
+* Card no Trello da unidade responsável pelo artefacto, se este tiver erros.
 
-#### RESPONSÁVEIS
-| Nome | Curso | Cargo |
-|-|-|-|
-|||
+## CRITÉRIO DE SAÍDA
+* Aquando a validação do pull request do(s) referido(s) artefacto(s)
 
-<br>
-
-#### INPUTS
-* Todos os documentos desenvolvidos por qualquer módulo do trabalho.
-
-<br>
-
-#### CRITÉRIO DE ATIVAÇÃO/TRIGGER
-Para iniciar esta atividade é necessário que os elementos responsáveis pelo documento peçam a sua aprovação ao Coordenador de Qualidade.
-
-<br>
-
-### DESCRIÇÃO DAS TAREFAS
-1. A pessoa encarregue pela validação do documento tem de fazer a análise da estrutura e do conteúdo, fazendo as notas necessárias no documento original.
-   * Estrutura do documento: Aferir que o ficheiro contém cabeçalho, nome da equipa, versão, autores, índice e o desenvolvimento.
-   * Conteúdo do documento: Verificar se os requisitos do documento foram compridos, como o contexto, sintaxe, coerência e erros ortográficos.
-
-2. Após a análise inicial, é feita a final pelo Coordenador de Qualidade.
-
-3. Caso não tenham sido feitas nenhumas anotações, o Coordenador de Qualidade adiciona o documento para o *branch master* presente no *GitHub*, caso contrário os autores do documento fazem as alterações recomendadas e volta ao passo 1 da tarefa.
-
-<br>
-
-### OUTPUTS
-* É obrigatório que após cada validação seja redigido um relatório que contenha a lista de alterações feitas, os responsáveis e o tempo despendido.
-* Documento válido e entregue aos seus dirigentes, com as devidas notas para que os mesmos possam alterar o documento, para que possa novamente ser submetido ao processo aqui descrito.
-
-<br>
-
-### MÉTRICAS
-* Número de documentos validados;
-* Esforço de cada elemento;
-* Número de alterações feitas em qualquer documento.
-
-<br>
+## MÉTRICAS
+* Nº de inconformidades encontradas na revisão de processos;
+* Nº de processos validados;
+* Nº de cards verificadas;

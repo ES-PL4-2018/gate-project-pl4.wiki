@@ -1,6 +1,6 @@
 # REUNIÕES
 
-**DOC ID:** QA\_REUN\_v1
+**DOC ID:** TEAM_MEETINGS
 
 #### TABELA DE VERSÕES
 
