@@ -1,6 +1,6 @@
 # Criação/Alteração da identidade da equipa (nome e grafismo)
 
-**DOC ID:** MQ\_PM\_IDENTITY\_v0.2
+**DOC ID:** MQ\_GES\_IDENTITY\_v0.2
 
 #### TABELA DE VERSÕES
 

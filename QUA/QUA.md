@@ -34,7 +34,7 @@ Sergii Mykolyshyn | LEI | sergii@student.dei.uc.pt
 
 ### Processos
 
-Description | Name
+Descrição | Nome
 --- | ---
 Criação processos | [QUA_CRIACAO_PROCESSO](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/QUA_CRIACAO_PROCESSO)
 Descrição unidade manual qualidade | [QUA_MQ_UNIT_DESC](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/QUA_MQ_UNIT_DESC)
