@@ -5,4 +5,4 @@
 |0.3|João Silva, João Soares, Madalena Santos, Maria Pereira, Pedro Fernandes, Sergii|week #4|Descrição formal das unidades da equipa|
 |0.4|João Silva, João Soares, Madalena Santos, Maria Pereira, Pedro Fernandes, Sergii|week #4|Estruturação do Manual de Qualidade|
 |1.0|João Silva, João Soares, Madalena Santos, Maria Pereira, Pedro Fernandes, Sergii|week #4|Primeira versão formal|
-|1.1|João Soares, Maria Pereira, Pedro Fernandes, Sergii Mykolyshyn, Vitor Ribeiro, Carlos Poiares|Adição processos
+|1.1|João Soares, Maria Pereira, Pedro Fernandes, Sergii Mykolyshyn, Vitor Ribeiro, Carlos Poiares|16/10/2018|Adição processos
