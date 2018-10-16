@@ -46,6 +46,6 @@ Validação processos | [QUA_VALIDACAO_PROCESSOS](https://github.com/ES-PL4-2018
 Redação atas | [TEAM_ATAS](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/TEAM_ATAS)
 Tomada decisões | [TEAM_DECISOES](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/TEAM_DECISOES)
 Reuniões equipa | [TEAM_MEETINGS](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/TEAM_MEETINGS)
-Orgânica equipa | [QUA_ORGANICA](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/QUA_ORGANICA)
+Orgânica equipa | [TEAM_ORGANICA](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/TEAM_ORGANICA)
 Realização tarefas | [TEAM_REALIZACAO_TAREFAS](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/TEAM_REALIZACAO_TAREFAS)
 Workflow Equipa | [TEAM_WORKFLOW](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/TEAM_WORKFLOW)

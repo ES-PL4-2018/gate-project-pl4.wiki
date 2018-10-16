@@ -35,7 +35,7 @@
      * [TEAM_ATAS](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/TEAM_ATAS)
      * [TEAM_DECISOES](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/TEAM_DECISOES)
      * [TEAM_MEETINGS](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/TEAM_MEETINGS)
-     * [QUA_ORGANICA](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/QUA_ORGANICA)
+     * [TEAM_ORGANICA](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/TEAM_ORGANICA)
      * [TEAM_REALIZACAO_TAREFAS](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/TEAM_REALIZACAO_TAREFAS)
      * [TEAM_WORKFLOW](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/TEAM_WORKFLOW)
   * [ENV](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/MQ_ENV)
