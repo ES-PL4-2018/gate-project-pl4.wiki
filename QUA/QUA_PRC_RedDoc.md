@@ -2,16 +2,17 @@
 
 **DOC ID:** QUA_PRC_RedDoc
 
+| UNIDADE | COORDENADOR |
+|---------|-------------|
+|    QUA   | João Soares |
+
 #### TABELA DE VERSÕES
 
-
-
-| VERSÃO | DATA | AUTORES | DESCRIÇÃO |
+| Versão | Data | Autor(es) | Descrição |
 |--------|------|---------|-----------|
-|0.1|26/09|Madalena|Rascunho inicial|
-|0.2|04/10|Pedro Fernandes|Alterações|
-
-
+|0.1|26/09/2018|Madalena|Rascunho inicial|
+|0.2|04/10/2018|Pedro Fernandes|Alterações|
+|1.0|20/10/2018|Pedro Fernandes|Revisão, edição e aprovação|
 
 #### DESCRIÇÃO DO PROCESSO
 
@@ -22,25 +23,17 @@ Na fase final do processo, o documento tem que ser aprovado pelos responsáveis 
 
 #### RESPONSÁVEIS
 
-
-| NOME | CURSO | CARGO |
-|------|-------|-------|
-| Madalena |LEI|Teamlead QA
-
+Qualquer membro de qualquer unidade.
 
 #### INPUTS
 
 * Informações necessárias à redação do documento.
 
-
-
-### CRITÉRIO DE ATIVAÇÃO/TRIGGER
+#### CRITÉRIO DE ENTRADA/ATIVAÇÃO
 
 * Este processo inicia-se quando existe a necessidade de redação de um documento, quer seja um relatório, uma ata, ou o produto final de um outro processo.
 
-
-
-### DESCRIÇÃO DAS TAREFAS
+#### DESCRIÇÃO DAS TAREFAS
 
 * Redação de documento segundo as seguintes regras:
 	* Todos os documentos de texto devem estar no formato Markdown (.md);
@@ -65,44 +58,27 @@ Na fase final do processo, o documento tem que ser aprovado pelos responsáveis 
 	* Finalmente, qualquer documento é validado pela equipa de Qualidade, onde são verificados todos os parâmetros formais do processo;
 	* NOTA: É necessário notificar as equipas respetivas aquando a fase de aprovação/validação, para que estas possam prosseguir aos processos.
 
-
-
-
-### CICLO DE VIDA DOS ARTEFACTOS
+#### CICLO DE VIDA DOS ARTEFACTOS
 
 1) O documento é redigido;
 2) O documento é aprovado pela equipa (caso existam modificações a fazer, seguir passo 1);
-3) O documento é validado pela QA (caso existam modificações a fazer, seguir passo 1);
+3) O documento é validado pela QUA (caso existam modificações a fazer, seguir passo 1);
 4) O documento é arquivado.
 
-(acrescentar esquema visual)
-
-
-### OUTPUTS
+#### OUTPUTS
 
 * O documento que foi redigido;
 * O relatório de esforço aplicado para esta tarefa.
 
-
-### CRITÉRIO DE SAÍDA
-
+#### CRITÉRIO DE SAÍDA
 
 * O processo termina quando o documento estiver aprovado e validado, e for dado como definitivo.
 
-
-
-### MÉTRICAS
+#### MÉTRICAS DE AVALIAÇÃO
 
 * Nº de horas despendidas na redação do documento;
 * Nº de erros encontrados nas várias revisões do documento.
 
+#### APROVAÇÃO E VALIDAÇÃO
 
-
-### APROVAÇÃO E VALIDAÇÃO
-
-* O documento é aprovado por toda a unidade responsável, e posteriormente validado pela unidade de QA.
-
-
-
-
-
+* O documento é aprovado por toda a unidade responsável, e posteriormente validado pela unidade de QUA.
