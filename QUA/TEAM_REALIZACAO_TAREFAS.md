@@ -2,86 +2,54 @@
 
 **DOC ID:**  TEAM_REALIZACAO_TAREFAS
 
+| UNIDADE | COORDENADOR |
+|---------|-------------|
+|    QUA     |    João Soares    |   
+
 #### TABELA DE VERSÕES
 
-| VERSÃO | DATA | AUTORES | DESCRIÇÃO |
+| Versão | Data | Autor(es) | Descrição |
 |--------|------|---------|-----------|
 |   0.1     |    26/09/2018  |    João Silva     |       Criação do processo    |
 |   0.2     |    03/10/2018  |    Sergii Mykolyshyn     |       Alterações    |
-
-<br>
-
-| UNIDADE | COORDENADOR |
-|---------|-------------|
-|    QA     |    Madalena Santos    |     
-
-<br>
+|   0.3     |    20/10/2018  |    Pedro Fernandes     | Edição |
 
 #### DESCRIÇÃO DO PROCESSO
 
 Este processo é responsável por definir os procedimentos a tomar durante a realização de uma tarefa.
 
-<br>
-
-
-#### RESPONSÁVEIS
-
-| NOME | CURSO | CARGO |
-|------|-------|-------|
-|      |       |       |
-|      |       |       |
-
-<br>
-
 #### INPUTS
 
 * Designação de um responsável, por parte do coordenador da unidade, para a realização da tarefa.
 
-<br>
-
-#### CRITÉRIO DE ATIVAÇÃO/TRIGGER
+#### CRITÉRIO DE ENTRADA/ATIVAÇÃO
 
 Este processo é ativado quando é necessária a realização de uma tarefa.
 
-<br>
-
-
-### DESCRIÇÃO DAS TAREFAS
+#### DESCRIÇÃO DAS TAREFAS
 
 * O coordenador da unidade deve designar um responsável para a realização da tarefa;
 * Antes da elaboração do relatório, o coordenador da unidade deve fazer uma verificação de modo a confirmar se a tarefa foi executada com sucesso;
 * Após confirmação por parte do coordenador, deve ser realizado o relatório sobre a tarefa realizada.
 
-<br>
+#### CICLO DE VIDA DOS ARTEFACTOS
 
-### CICLO DE VIDA DOS ARTEFACTOS
-
-1. Realização da tarefa.
+1. Realização da tarefa;
 2. Verificação por parte do coordenador. (Caso não seja aprovado regressa ao ponto 1)
 
-<br>
-
-### OUTPUTS
+#### OUTPUTS
 
 * Relatório sobre a tarefa realizada, de acordo com o *template* definido para o efeito.
 
-<br>
-
-### CRITÉRIO DE SAÍDA
+#### CRITÉRIO DE SAÍDA
 
 * O processo acaba quando é publicado no *GitHub* o relatório sobre a realização da tarefa.
 
-<br>
-
-### MÉTRICAS
+#### MÉTRICAS DE AVALIAÇÃO
 
 * Número de horas para realização da tarefa;
 * Número de alterações necessárias.
 
-<br>
-
-### APROVAÇÃO E VALIDAÇÃO
+#### APROVAÇÃO E VALIDAÇÃO
 
 O relatório sobre a realização da tarefa deve ser revisto pela unidade de QA de forma a confirmar a sua publicação na plataforma *GitHub*.
-
-<br>
