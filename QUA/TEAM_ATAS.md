@@ -4,19 +4,17 @@
 
 | UNIDADE | COORDENADOR |
 |---------|-------------|
-|    QA     |    João Soares    | 
+|    QUA     |    João Soares    | 
 
 #### TABELA DE VERSÕES
 
-| VERSÃO | DATA | AUTORES | DESCRIÇÃO |
+| Versão | Data | Autor(es) | Descrição |
 |--------|------|---------|-----------|
 |   0.1     |    26/09/2018  |    João Silva     |       Criação do processo    |
 |0.2|03/10/2018|Pedro Fernandes|Alterações|
 |0.3|16/10/2018|Maria Pereira|Alteração Processo|
 |1.0|16/10/2018|João Soares|Revisão e Aprovação
-
-
-<br>    
+|2.0|20/10/2018|Pedro Fernandes|Revisão, edição e aprovação  
 
 #### DESCRIÇÃO DO PROCESSO
 
@@ -28,12 +26,12 @@ O responsável é o secretário nomeado para a realização da ata e, posteriorm
 
 #### INPUTS
 
-- Template para ata;
+- *Template* para ata;
 - Nomeação de um ou mais secretário para a realização da ata;
 - Ordem de trabalhos;
 - Decisões tomadas na reunião.
 
-#### CRITÉRIO DE ATIVAÇÃO/TRIGGER
+#### CRITÉRIO DE ENTRADA/ATIVAÇÃO
 
 Este processo é ativado no início de uma reunião.
 
@@ -47,7 +45,7 @@ Este processo é ativado no início de uma reunião.
 #### CICLO DE VIDA DOS ARTEFACTOS
 
 1. Redação da ata;
-2. Verificação por parte da equipa de QA (caso não seja aprovado regressa ao ponto 1);
+2. Verificação por parte da equipa de QUA (caso não seja aprovado regressa ao ponto 1);
 3. Publicação da ata no *GitHub*.
 
 #### OUTPUTS
@@ -58,11 +56,11 @@ Este processo é ativado no início de uma reunião.
 
 O processo acaba quando a ata é validada e publicada na plataforma GitHub.
 
-#### MÉTRICAS
+#### MÉTRICAS DE AVALIAÇÃO
 
 - Número de horas para realização da tarefa;
 - Número de alterações necessárias.
 
 #### APROVAÇÃO E VALIDAÇÃO
 
-A ata deve ser publicada na plataforma *GitHub* (num prazo de 24 horas) num novo *branch* biforcado do *branch* relativo aos documentos da QA. Aquando a aprovação por parte da equipa e do *leader* da equipa, deve ser feito um *pull request* para o *branch* QA. Este PR é aprovado depois de ser feita a validação da ata pela equipa da Qualidade, permitindo a arquivação definitiva do documento.
+A ata deve ser publicada na plataforma *GitHub* (num prazo de 24 horas) num novo *branch* biforcado do *branch* relativo aos documentos da QUA. Aquando a aprovação por parte da equipa e do *leader* da equipa, deve ser feito um *pull request* para o *branch* QUA. Este PR é aprovado depois de ser feita a validação da ata pela equipa da Qualidade, permitindo a arquivação definitiva do documento.
