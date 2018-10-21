@@ -25,7 +25,7 @@ Todos os elementos da equipa estão responsáveis por seguir este processo. As e
 | NOME | CURSO | CARGO |
 |------|-------|-------|
 |João Soares|LEI|Gestor QUA|
-|Madalena Santos|LEI|Gestor PM|
+|Madalena Santos|LEI|GP|
 |Pedro Silva|LEI|Gestor ENV|
 
 
