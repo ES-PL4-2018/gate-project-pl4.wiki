@@ -42,7 +42,7 @@ O processo de reuniões serve para discussão de tarefas e distribuição destas
 - Verificar se os requisitos são cumpridos.
 
 ### OUTPUTS
-- Ata da reunião guardada no GitHub ATA_TST_#1.md.
+- Ata da reunião guardada no GitHub ATA_TST_NºReunião_NºSprint.md (Ex: ATA_TST_1_S2).
 - Documento de tarefas para os testes, caso necessário, TST_TASKS_#1.md.
 - Lista de tarefas a fazer, colocadas no Trello.
 
