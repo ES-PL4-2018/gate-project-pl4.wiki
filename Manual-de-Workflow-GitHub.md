@@ -106,9 +106,9 @@ As tags serão usadas tanto para Issues e nomes de branches para melhor indentif
 | --- | --- |
 | Gestão| GES |
 |Requisitos   | REQ  |
-|Implementação   |DEV  |
+|Implementação   |IMP |
 |Testes   | TST  |
-|Qualidade   | QA  |
+|Qualidade   | QUA  |
 |Ambiente   |ENV   |
 |Projeto   |PROJ |
 |Hotfix   |HTF   |  
