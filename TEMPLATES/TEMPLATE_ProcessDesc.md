@@ -63,4 +63,4 @@ Este template serve como modelo para a redação dos processos das equipas, deve
 
 #### APROVAÇÃO E VALIDAÇÃO
 
-<A unidade de QA está encarregue da validação dos processos. Geralmente, a qualidade de um processo é determinada em função das métricas de avaliação e na redação de relatórios de esforço para as tarefas realizadas durante um processo. No entanto, todos os processos devem ser aprovados pela sub-equipa responsável, e caso necessário, por toda a equipa>
+<A unidade de QUA está encarregue da validação dos processos. Geralmente, a qualidade de um processo é determinada em função das métricas de avaliação e na redação de relatórios de esforço para as tarefas realizadas durante um processo. No entanto, todos os processos devem ser aprovados pela sub-equipa responsável, e caso necessário, por toda a equipa>
