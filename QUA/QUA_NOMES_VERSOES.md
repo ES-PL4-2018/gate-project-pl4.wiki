@@ -78,4 +78,4 @@ Procedimento gestão de nomes a atribuir aos artefactos gerados no âmbito do pr
 
 #### APROVAÇÃO E VALIDAÇÃO
 
-* A tarefa é revista por membros da equipa de QA e posteriormente publicada no *GitHub*.
+* A tarefa é revista por membros da equipa de QUA e posteriormente publicada no *GitHub*.
