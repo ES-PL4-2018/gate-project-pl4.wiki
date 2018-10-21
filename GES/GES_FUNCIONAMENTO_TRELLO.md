@@ -7,7 +7,7 @@
 | Versão | Data | Autor(es) | Descrição
 |---|---|---|---
 |0.1|15/10/2018|Madalena|Primeiro rascunho|
-|1.0|15/10/2018João Soares|Revisão e Aprovação
+|1.0|15/10/2018|João Soares|Revisão e Aprovação
 
 
 
