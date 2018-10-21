@@ -8,4 +8,5 @@
 * GP - Gestor(a) de Projeto
 * RH - Recursos Humanos
 * RSC - Risco(s)
+* REL - Relatório
 * LEI - Licenciatura em Engenharia Informática
