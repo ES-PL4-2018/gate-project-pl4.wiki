@@ -45,7 +45,7 @@ Este processo é ativado sempre que se pretende realizar uma reunião.
 #### OUTPUTS
 
 * Ata da reunião que deve ser realizada até 24 horas depois da reunião;
-* O nome do ficheiro da ata deve seguir o seguinte formato "ATA_UNIDADE_#Nº";
+* O nome do ficheiro da ata deve seguir o seguinte formato "ATA_UNIDADE_NºReunião_SNºSprint" (Ex: ATA_QUA_1_S2);
 * As decisões mais importantes devem ser partilhadas no respetivo canal do *Slack* aquando a ausência de parte dos convocados, para permitir que toda a unidade/equipa seja atualizada e possa opinar sobre os assuntos abordados;
 
 #### CRITÉRIO DE SAÍDA
@@ -60,4 +60,4 @@ Este processo é ativado sempre que se pretende realizar uma reunião.
 
 #### APROVAÇÃO E VALIDAÇÃO
 
-A ata da reunião deve ser publicada na plataforma *GitHub* (até 24h depois da realização da reunião) num novo *branch* biforcado do *branch* relativo aos documentos da QA. Aquando a aprovação por parte da equipa e do *leader* da equipa, deve ser feito um *pull request* para o *branch* QA. Este PR é aprovado depois de ser feita a validação da ata pela equipa da Qualidade, permitindo a arquivação definitiva do documento.
+A ata da reunião deve ser publicada na plataforma *GitHub* (até 24h depois da realização da reunião) num novo *branch* biforcado do *branch* relativo aos documentos da QUA. Aquando a aprovação por parte da equipa e do *leader* da equipa, deve ser feito um *pull request* para o *branch* QUA. Este PR é aprovado depois de ser feita a validação da ata pela equipa da Qualidade, permitindo a arquivação definitiva do documento.
