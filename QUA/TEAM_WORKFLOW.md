@@ -30,7 +30,7 @@ Todos os elementos da equipa estão responsáveis pela execução deste processo
 
 * Começa o sprint;
 * REQ deve contactar o cliente, elaborando, primeiramente, a **tabela de requisitos** e os **mockups**. É muito importante que estas tarefas estejam concluídas, no máximo, até ao fim da primeira semana do sprint;
-* Assim, DEV pode começar a implementar o produto;
+* Assim, IMP pode começar a implementar o produto;
 * Ao longo do sprint, REQ deve elaborar o **documento de requisitos**;
 * Na fase final da implementação, são feitos testes unitários e o código é aprovado pelo *team-lead*;
 * Após ser aprovado, o código é testado pela unidade TST, e na fase final, aprovado pelo respetivo *team-lead*;
