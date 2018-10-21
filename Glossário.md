@@ -10,3 +10,5 @@
 * RSC - Risco(s)
 * REL - Relatório
 * LEI - Licenciatura em Engenharia Informática
+* LDM - Licenciatura em Design e Multimédia
+* PL - Prática Laboratorial
