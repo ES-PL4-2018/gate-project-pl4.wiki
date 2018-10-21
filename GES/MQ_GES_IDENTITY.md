@@ -41,7 +41,7 @@ Sempre que seja considerada a criação / edição da identidade da equipa.
 
 1. Criação de várias propostas de identidade através de *outsourcing* a elementos de LDM;
 2. Avaliação das propostas existentes pelos elementos da equipa e escolha das 2 melhores (caso não existam pelo menos 2 ou nenhuma tenha qualidade suficiente, deverão ser devolvidas ao designer com feedback / propostas de alteração);
-3. Avaliação das 2 melhores propostas pela equipa de PM e escolha final da nova identidade da equipa;
+3. Avaliação das 2 melhores propostas pela equipa de GES e escolha final da nova identidade da equipa;
 4. Elaboração de relatório / *task* da escolha;
 5. Comunicação à equipa das alterações da identidade.
 
