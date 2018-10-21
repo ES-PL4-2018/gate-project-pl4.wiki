@@ -18,7 +18,7 @@
 
 Este processo é utilizado sempre que existe a necessidade de redação de um documento, independentemente do tipo de documento. Todos os documentos formais/técnicos têm que seguir certos parâmetros. Qualquer membro de qualquer unidade pode estar envolvido neste processo.
 
-Na fase final do processo, o documento tem que ser aprovado pelos responsáveis e validado pela unidade de QA.
+Na fase final do processo, o documento tem que ser aprovado pelos responsáveis e validado pela unidade de QUA.
 
 
 #### RESPONSÁVEIS
