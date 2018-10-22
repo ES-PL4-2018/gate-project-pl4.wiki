@@ -5,6 +5,7 @@
 |-|-|-|-|
 | 0.1 | ? | ? | Criação do processo |
 | 0.2 | 04/10/2018 | Maria Pereira | Alterações |
+| 0.5 | 22/10/2018 | Carlos Poiares | Alterações, Revisão e Aprovação|
 
 
 | QA |Estado: Incompleto | Madalena Santos|
@@ -14,17 +15,17 @@
 Este processo consiste na constante revisão da forma como a equipa trabalha, de acordo com o Manual de Qualidade.
 
 ## **RESPONSÁVEIS**
-Nome | Curso | Função | Contato
---- | --- | --- | ---
-pessoa1 | curso | Líder/Assistente | mail
+Equipa de Qualidade.
 
 ## **INPUTS**
-* Inquérito exaustivo feito aos líderes das equipas.
+* Análise dos artefactos produzidos,comparação com os respectivos processos e templates, e inquérito aos líderes de unidade..
 
-## **CRITÉRIO DE ATIVAÇÃO/TRIGGER**
+## **CRITÉRIO DE ENTRADA/ATIVAÇÃO**
 * Realizado semanalmente.
 
 ## **DESCRIÇÃO DAS TAREFAS**
+* Análise das regras impostas para o respectivo processo através do Manual de Qualidade e das templates disponíveis.
+* Verificação do cumprimento das mesmas.
 * Realização de um inquérito para averiguar se o funcionamento dos processos está a corresponder às regras da equipa.
 * Os membros da equipa da qualidade são responsáveis por notificar toda a equipa quando algo não está dentro dos parâmetros definidos.
 
@@ -37,3 +38,6 @@ pessoa1 | curso | Líder/Assistente | mail
 ## **MÉTRICAS**
 * Quantidade de dados recolhidos.
 * Qualidade do trabalho realizado até ao momento.
+
+## **APROVAÇÃO E VALIDAÇÃO**
+Qualquer membro da Equipa de Qualidade está apto de validar um processo ou documento. Apenas uma validação é necessária.
