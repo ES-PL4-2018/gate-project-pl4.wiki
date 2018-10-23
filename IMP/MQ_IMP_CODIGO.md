@@ -7,11 +7,19 @@
 | 1.0 | 23/10/2018 | João Gonçalves | Alterações/Revisão |
 
 ### Descrição:
-Este processo descreve o desenvolvimento de código fonte.
+Este processo descreve o desenvolvimento de código fonte. Serve como guia para a equipa de implementação se organizar.
 
 
-### **Membros e funções:**
-Cada membro desta equipa tem objetivos diferentes tendo em conta o planeamento semanal e distribuição de tarefas, sendo uma parte responsável pelo servidor enquanto os restantes ficam responsáveis pelo lado do cliente.
+### **Membros:**
+| Nome             | Curso | Contacto                     |
+| ---------------  | ----- | ---------------------------- |
+| Alexandre Brito  | LEI   | adbrito@hotmail.com          |
+| Flávio Fernandes | LEI   | ffernandes@hotmail.com       |
+| João Montenegro  | LEI   | montenegro@gmail.com         |
+| João Gonçalves   | LEI   | jgoncalves@student.dei.uc.pt |
+| Guilherme Tavares| LEI   | guilherme@student.dei.uc.pt  |
+
+### **Tarefas:**
 
 
 ### **Critério de Entrada/Ativação:**
