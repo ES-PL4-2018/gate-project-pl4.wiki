@@ -2,6 +2,7 @@
 
 ### TABELA DE VERSÕES
 | VERSÃO | DATA | AUTORES | DESCRIÇÃO |
+|--------|------|---------|-----------|
 | 0.1 | 4/10/2018 | João Soares | Criação do processo |
 | 1.0 | 23/10/2018 | João Gonçalves | Alterações/Revisão |
 
