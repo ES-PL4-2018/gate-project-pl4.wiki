@@ -15,9 +15,9 @@ Este processo descreve o desenvolvimento de código fonte. Serve como guia para 
 ### **Responsáveis:**
 | Nome             | Curso | Contacto                     |
 | ---------------  | ----- | ---------------------------- |
-| Alexandre Brito  | LEI   | adbrito@hotmail.com          |
-| Flávio Fernandes | LEI   | ffernandes@hotmail.com       |
-| João Montenegro  | LEI   | montenegro@gmail.com         |
+| Alexandre Brito  | LEI   | adbrito@student.dei.uc.pt    |
+| Flávio Fernandes | LEI   | ffernandes@student.dei.uc.pt |
+| João Montenegro  | LEI   | montenegro@student.dei.uc.pt |
 | João Gonçalves   | LEI   | jgoncalves@student.dei.uc.pt |
 | Guilherme Tavares| LEI   | guilherme@student.dei.uc.pt  |
 
