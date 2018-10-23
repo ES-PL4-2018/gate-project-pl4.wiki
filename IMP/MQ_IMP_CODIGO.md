@@ -1,16 +1,18 @@
 ## **MQ_IMP_CODIGO**
 
+
 ### TABELA DE VERSÕES
 | VERSÃO | DATA | AUTORES | DESCRIÇÃO |
 |--------|------|---------|-----------|
 | 0.1 | 4/10/2018 | João Soares | Criação do processo |
-| 1.0 | 23/10/2018 | João Gonçalves | Alterações/Revisão |
+| 1.0 | 23/10/2018 | João Gonçalves | Revisão |
+
 
 ### Descrição:
 Este processo descreve o desenvolvimento de código fonte. Serve como guia para a equipa de implementação se organizar.
 
 
-### **Membros:**
+### **Responsáveis:**
 | Nome             | Curso | Contacto                     |
 | ---------------  | ----- | ---------------------------- |
 | Alexandre Brito  | LEI   | adbrito@hotmail.com          |
@@ -19,7 +21,9 @@ Este processo descreve o desenvolvimento de código fonte. Serve como guia para 
 | João Gonçalves   | LEI   | jgoncalves@student.dei.uc.pt |
 | Guilherme Tavares| LEI   | guilherme@student.dei.uc.pt  |
 
-### **Tarefas:**
+
+### **Inputs:**
+* Manual de Requisitos.
 
 
 ### **Critério de Entrada/Ativação:**
@@ -27,16 +31,24 @@ Este processo descreve o desenvolvimento de código fonte. Serve como guia para 
 * Problemas detetados pela equipa de testes.
 
 
-### **Inputs:**
-* Manual de Requisitos.
-
-
 ### **Tarefas:**
-Desenvolvimento de código que segue o manual de requisitos. 
+Desenvolvimento de código para realizar as funcionalidades pedidas pelos critérios de entrada. As tarefas são distribuidas pelo líder da unidade entre os membros.
+
+
+### **Ciclo de vida dos artefactos:**
+Os artefactos de entrada são válidos enquanto as tarefas não estiverem todas implementadas e aprovadas   
 
 
 ### **Validação:**
 A validação é feita pelo coordenador da unidade e pelas equipas de teste e qualidade.
+
+
+### **Outputs:**
+* Código-fonte.
+
+
+## **Critérios de saída**:
+Upload de ficheiros de código no git e validação pelos responsáveis
 
 
 ### **Métricas:**
@@ -44,6 +56,3 @@ A validação é feita pelo coordenador da unidade e pelas equipas de teste e qu
 * Número de *commits*;
 * Qualidade das tarefas concluídas.
 
-
-### **Outputs:**
-* Código-fonte.
