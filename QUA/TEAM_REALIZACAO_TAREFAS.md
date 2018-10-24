@@ -20,7 +20,8 @@ Este processo é responsável por definir os procedimentos a tomar durante a rea
 
 #### INPUTS
 
-* Designação de um responsável, por parte do coordenador da unidade, para a realização da tarefa.
+* Descrição da tarefa;
+* Tempo estimado.
 
 #### CRITÉRIO DE ENTRADA/ATIVAÇÃO
 
@@ -28,27 +29,29 @@ Este processo é ativado quando é necessária a realização de uma tarefa.
 
 #### DESCRIÇÃO DAS TAREFAS
 
-* O coordenador da unidade deve designar um responsável para a realização da tarefa;
-* Antes da elaboração do relatório, o coordenador da unidade deve fazer uma verificação de modo a confirmar se a tarefa foi executada com sucesso;
-* Após confirmação por parte do coordenador, deve ser realizado o relatório sobre a tarefa realizada.
+* Cada membro da unidade associa-se a uma card do **Trello**, que corresponde a uma tarefa;
+* Quando uma tarefa estiver concluída, o seu responsável coloca a card correspondente na secção **Done** do **Trello**;
+* Cria-se um **pull request** para a **branch** da unidade QUA, que fica responsável pela aprovação/não aprovação da tarefa.
 
 #### CICLO DE VIDA DOS ARTEFACTOS
 
 1. Realização da tarefa;
-2. Verificação por parte do coordenador. (Caso não seja aprovado regressa ao ponto 1)
+2. Verificação por parte de um membro da equipa da QUA. (Caso o **pull request** não seja aprovado, é necessário corrigir as inconformidades e voltar a enviar o documento para a **branch** da QUA)
 
 #### OUTPUTS
 
-* Relatório sobre a tarefa realizada, de acordo com o *template* definido para o efeito.
+* Tarefa realizada e respetivo pull request;
+
 
 #### CRITÉRIO DE SAÍDA
 
-* O processo acaba quando é publicado no *GitHub* o relatório sobre a realização da tarefa.
+* O processo acaba quando o **pull request** for aprovado.
 
 #### MÉTRICAS DE AVALIAÇÃO
 
 * Número de horas para realização da tarefa;
-* Número de alterações necessárias.
+* Número de alterações necessárias;
+* Duração real.
 
 #### APROVAÇÃO E VALIDAÇÃO
 
