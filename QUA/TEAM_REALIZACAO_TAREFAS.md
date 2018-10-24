@@ -13,6 +13,7 @@
 |   0.1     |    26/09/2018  |    João Silva     |       Criação do processo    |
 |   0.2     |    03/10/2018  |    Sergii Mykolyshyn     |       Alterações    |
 |   0.3     |    20/10/2018  |    Pedro Fernandes     | Edição |
+|   1.0     |    24/10/2018  |    Sergii Mykolyshyn     | Edição |
 
 #### DESCRIÇÃO DO PROCESSO
 
