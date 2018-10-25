@@ -36,7 +36,7 @@ Sempre que existam dados/artefactos a serem arquivados que não se enquadrem em 
 1. Discussão da estrutura mais indicada de suporte aos dados e seu enquadramento (listas, tabelas, esquemas, criação de estatística, etc);
 2. Deverá ser criado um *template* utilizando o modelo de estrutura base com a codificação QA_TEMPLATE_STRUCT, com "dummy data" para prova de conceito;
 3. Aprovação do *template* pela QUA (Se não aprovado volta ao ponto 1);
-4. Caso seja considerado necessário pela QUA, deverá ser criado igualmente um processo para normalizar a utilização do *template*, referir ao processo QA_TEMPLATE_ProcessDesc_v0;
+4. Caso seja considerado necessário pela QUA, deverá ser criado igualmente um processo para normalizar a utilização do *template*, referir ao processo QA_TEMPLATE_ProcessDesc;
 5. Codificação do *template* pela QUA.
 
 #### CICLO DE VIDA DOS ARTEFACTOS

@@ -1,9 +1,11 @@
-# QUA_TEMPLATE_STRUCT
+# TEMPLATE_STRUCT
 
 
-Status | Version
---- | ---
-document status | version
+#### TABELA DE REVISÕES
+
+Rev # | Autor|  Descrição | Data
+--- | --- | --- | ---
+rev | author | things donne on revision | when
 
 #### Descrição dos dados
 
