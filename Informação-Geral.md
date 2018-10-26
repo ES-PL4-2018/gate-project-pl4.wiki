@@ -2,5 +2,5 @@ O objetivo deste documento é enumerar e descrever todos os processos utilizados
 
 Desta maneira, são formalizadas todas as diretrizes sob as quais trabalha a equipa. 
 
-##Apresentação do projeto
+## Apresentação do projeto
 

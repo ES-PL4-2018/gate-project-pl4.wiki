@@ -5,24 +5,26 @@ A equipa de Quality Assurance é responsável pela gestão e verificação proce
 
 Unit | Date | Lead | Co-Lead
 --- | --- | --- | ---
-QUA | 01/10/2018 | Madalena | -TBD-
+QUA | João Soares | 26/10/2018 | João Soares | Maria Pereira
 
 <br/>
 
 Status | Version
 --- | ---
 Draft | 0.1
+Revisao e Aprovação | 1.0
 
 ### Membros
 
 Name | Course | e-mail
 --- | :---: | ---
-Madalena | LEI | mcsantos@student.dei.uc.pt
+
 Maria Pereira | LEI | mjpereira@student.dei.uc.pt
-João Silva | LEI | jmbds@student.dei.uc.pt
+Carlos Poiares | LEI | cpoiares@student.dei.uc.pt
 Joao Soares | LEI | jmsoares@student.dei.uc.pt
 Pedro Fernandes | LEI | pfernandes@student.dei.uc.pt
 Sergii Mykolyshyn | LEI | sergii@student.dei.uc.pt
+Vitor Hugo Machado Ribeiro | LEI | vitorribeiro98@gmail.com
 
 
 ### Objetivos
