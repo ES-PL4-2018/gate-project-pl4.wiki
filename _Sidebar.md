@@ -5,6 +5,7 @@
   * [Glossário](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/Glossário)
   * [GES](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/MQ_GES)
      * [MQ_GES_RH](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/MQ_GES_RH)
+     * [GES_TROCAS_SPRINTS](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/GES_TROCAS_SPRINTS)
      * [GES_RH_AVAL_APR_SEMANAL](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/GES_RH_AVAL_APR_SEMANAL)
      * [GES_RH_ACOMPANHAMENTO](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/GES_RH_ACOMPANHAMENTO)
      * [MQ_GES_RH_SUP](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/MQ_GES_RH_SUP)
