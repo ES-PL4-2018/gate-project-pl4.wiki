@@ -50,4 +50,4 @@
      * [TST_TEMPLATE_RESULTADOS](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/TST_TEMPLATE_RESULTADOS)
      * [TST_TEMPLATE_REVISAO_INDIVIDUAL](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/TST_TEMPLATE_REVISAO_INDIVIDUAL)
      * [TST_TEMPLATE_TASKS](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/TST_TEMPLATE_TASKS)
-     * [TST_TEMPLATE_REVISAO_SPRINT](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/TST_TEMPLATE_REVISAO_SPRINT)
+     * [TST_TEMPLATE_REVISAO_SPRINT](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/TST_TEMPLATE_REVISAO_SPRINT%23n)
