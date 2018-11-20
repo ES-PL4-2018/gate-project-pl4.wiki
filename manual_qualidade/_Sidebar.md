@@ -23,7 +23,7 @@
 		* [Rework](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/MQ_IMP_REWORK)
 	* [Testes](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/MQ_TST)
 		* [Testes código](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/TST_TESTES_CODIGO)
-	* [QUA](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/QUA)
+	* [Qualidade](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/QUA)
 		* [Monitorização processos e métricas](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/QUA_MONITORIZACAO_PROCESSOS)
 	* [Ambiente](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/MQ_ENV)
 		* [Ferramentas](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/MQ_ENV_FB)
