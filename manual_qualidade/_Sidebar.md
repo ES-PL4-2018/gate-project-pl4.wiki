@@ -1,4 +1,4 @@
-![GATE](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/http://onept.pt/gatepl4/gate_119x35.png)
+![GATE](http://onept.pt/gatepl4/gate_119x35.png)
 * [GATE](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/Home)
 	* [Tabela Revisões](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/revisoes)
 	* [Informação Geral](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/info-geral)
