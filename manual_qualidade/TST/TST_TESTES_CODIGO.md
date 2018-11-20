@@ -1,6 +1,6 @@
-### MQ_TST_TESTES_CÓDIGO
+### TST_TESTES_CÓDIGO
 
-**DOC_ID:** MQ_TST_TESTES CÓDIGO
+**DOC_ID:** TST_TESTES CÓDIGO
 
 | Unidade | Coordenador   |
 | ------- | ------------- |
@@ -14,6 +14,8 @@
 | 1.0    | 17/10/2018 | Jessica Cunha | Alteração de acordo com o novo método de trabalho      |
 | 1.1    | 20/10/2018 | Ricardo Paiva | Add info sobre métricas e ciclo de vida dos artefactos |
 |2.0|26/10/2018|Maria Pereira | Validação|
+| 2.1 | 14/11/2018 | Jessica Cunha | Alteração de acordo com a inspeção realizada |
+| 2.2 | 15/11/2018 | Jessica Cunha | Alteração do ID de acordo com a QA |
 
 ------
 

@@ -13,7 +13,7 @@ Este template serve como modelo para a redação dos processos das equipas, deve
 
 # <NOME COMPLETO DO PROCESSO>
 
-**DOC ID:** <ID DO PROCESSO (MESMO QUE O NOME DO FICHEIRO, EX: QUA_REUN)>
+**DOC ID:** <ID DO PROCESSO (MESMO QUE O NOME DO FICHEIRO, EX: QUA_REUN_v1)>
 
 | UNIDADE | COORDENADOR |
 |---------|-------------|
