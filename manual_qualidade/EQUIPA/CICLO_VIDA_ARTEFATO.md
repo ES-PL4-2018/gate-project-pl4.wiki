@@ -46,7 +46,7 @@ Necessidade de criar um artefacto
 
 ###### Diagrama:
 
-![cva](ciclo_vida_artefacto.png)
+![cva](manual_qualidade/EQUIPA/ciclo_vida_artefacto.png)
 
 #### OUTPUTS
 
