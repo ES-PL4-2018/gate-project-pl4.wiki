@@ -29,7 +29,7 @@
 		* [Ferramentas](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/MQ_ENV_FB)
 		* [Workflow GitHub](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/Manual-de-Workflow-GitHub)
 	* [TEMPLATES](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/TEMPLATES)
-                * [Ata](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/ATA_TEMPLATE)
+		* [Ata](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/ATA_TEMPLATE)
 		* [Relatorio/Ata Reunião Inspeção](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/fagan_inspection_meeting_report)
 		* [Relatório Inspeção Inspector](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/fagan_inspection_solo_report)
 		* [Template QUA Acompanhamento Unidade](https://github.com/ES-PL4-2018/gate-project-pl4/wiki/QUA_TEMPLATE_AcompUnid)
